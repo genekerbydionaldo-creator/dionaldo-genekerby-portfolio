@@ -1,0 +1,61 @@
+{
+  "personalInfo": {
+    "name": "Gene Kerby B. Dionaldo",
+    "title": "BSIT Student and Aspiring Web Developer",
+    "tagline": "I build small, working web projects and learn by shipping them.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Gene Kerby B. Dionaldo",
+    "ctaText": "See my projects",
+    "ctaLink": "#projects",
+    "email": "genekerby.dionaldo@carsu.edu.ph",
+    "about": {
+      "introduction": "I am a BSIT student at Caraga State University, College of Computing and Information Sciences, in Butuan City.",
+      "background": "This semester I am studying Data Structures and Algorithms and Web Systems and Technologies. In class I built a PHP CRUD API with PDO, tested through GitHub Actions, and a Library Management System for my final project defense.",
+      "interests": ["Web development", "Backend and APIs", "Algorithms and analysis", "Team hackathons"],
+      "goals": "I want to grow into a developer who writes clean, tested code and can build complete web systems from database to interface."
+    }
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/genekerbydionaldo-creator" },
+   { "label": "Facebook", "url": "https://www.facebook.com/kerby.dionaldo/" }
+  ],
+  "skills": [
+    { "category": "Web Development", "items": ["HTML5", "CSS3", "JavaScript", "PHP"] },
+    { "category": "Tools and Workflow", "items": ["Git", "GitHub", "GitHub Actions", "PDO"] },
+    { "category": "Computer Science Foundations", "items": ["Data Structures", "Algorithm Analysis", "Big-O Notation"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (College of Computing and Information Sciences)",
+      "years": "In progress, AY 2026-2027",
+      "description": "Current coursework includes ITE 14 Data Structures and Algorithm and IT 110 Web Systems and Technologies."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Records API",
+      "description": "A PHP CRUD API that uses PDO to create, read, update, and delete student records. Automated tests run on every push through GitHub Actions. Built for IT 110.",
+      "image": "images/project1.jpg",
+      "imageAlt": "GitHub Actions page showing two passing API Test runs for the Student Records API",
+      "technologies": ["PHP", "PDO", "GitHub Actions"],
+      "link": "https://github.com/genekerbydionaldo-creator/student-api"
+    },
+    {
+      "title": "Library Management System",
+      "description": "A console-based library system built with object-oriented design, with books, members, librarians, and loans saved in text files. Group project for my final project defense in the College of Computing and Information Sciences.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Title slide of the Library Management System final project presentation",
+      "technologies": ["Java", "OOP", "Text File Storage", "Custom Exceptions"],
+      "link": "https://github.com/genekerbydionaldo-creator"
+    },
+    {
+      "title": "CTRL, ALT, DEFEAT!",
+      "description": "A group activity design for a CCIS mini hackathon at Caraga State University. My team planned the rules, rounds, and challenges.",
+      "image": "images/project3.jpg",
+      "imageAlt": "First page of the CTRL, ALT, DEFEAT! mini hackathon activity design document",
+      "technologies": ["Event Design", "Teamwork"],
+      "link": "https://github.com/genekerbydionaldo-creator"
+    }
+  ]
+}
